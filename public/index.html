@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nkhelebeni Tiger1 - Professional sewing, mobile fridge rental, tents & chairs, and sprinter hire in Mukula, Limpopo. Stitch • Celebrate • Deliver.">
+  <meta name="keywords" content="sewing, tailoring, mobile fridge rental, tent hire, chair rental, sprinter hire, events, Limpopo, Mukula, Nkhelebeni Tiger1">
+  <meta name="author" content="Nkhelebeni Tiger1">
+  <meta name="theme-color" content="#1b5e20">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nkhelebenitiger1.co.za/">
+  <meta property="og:title" content="Nkhelebeni Tiger1 | Sewing & Equipment Hire">
+  <meta property="og:description" content="Professional sewing, mobile fridge rental, tents & chairs, and sprinter hire. Stitch • Celebrate • Deliver.">
+  <meta property="og:image" content="images/og-image.jpg">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://nkhelebenitiger1.co.za/">
+  <meta property="twitter:title" content="Nkhelebeni Tiger1 | Sewing & Equipment Hire">
+  <meta property="twitter:description" content="Professional sewing, mobile fridge rental, tents & chairs, and sprinter hire. Stitch • Celebrate • Deliver.">
+  <meta property="twitter:image" content="images/og-image.jpg">
+
+  <title>Nkhelebeni Tiger1 | Sewing & Equipment Hire</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">
+        <img src="images/logo.png" alt="Nkhelebeni Tiger1 Logo">
+      </a>
+      <nav class="nav">
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ✅ UPDATED HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content animate-on-scroll">
+        <h1 class="hero-title">Nkhelebeni Tiger1</h1>
+        <p class="hero-tagline">Stitch • Celebrate • Deliver</p>
+        <div class="hero-info">
+          <p>📞 072 173 9364 &nbsp;|&nbsp; 📍 Mukula, Limpopo</p>
+        </div>
+        <a href="#contact" class="btn btn-primary hero-btn">Book Now</a>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Our Services</h2>
+        <div class="services-grid">
+          <article class="service-card animate-on-scroll">
+            <img src="images/sewing.png" alt="Professional Sewing" class="service-img" loading="lazy">
+          </article>
+          <article class="service-card animate-on-scroll">
+            <img src="images/fridge.png" alt="Mobile Fridge Rental" class="service-img" loading="lazy">
+          </article>
+          <article class="service-card animate-on-scroll">
+            <img src="images/tents.png" alt="Tents & Chairs" class="service-img" loading="lazy">
+          </article>
+          <article class="service-card animate-on-scroll">
+            <img src="images/sprinter.png" alt="Sprinter Hire" class="service-img" loading="lazy">
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">About Us</h2>
+        <p class="animate-on-scroll">At Nkhelebeni Tiger1, we're more than a business—we're your neighbors. Built on family values and a commitment to excellence, we bring your ideas to life through custom tailoring, reliable event rentals, and dependable transport. Whether you're hosting a celebration, gearing up for market day, or need a vehicle for the journey, we deliver quality you can count on. Every request, handled with care.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Book or Inquire</h2>
+        <p class="contact-subtitle animate-on-scroll">Fill out the form below or reach us directly. We respond within 24 hours.</p>
+        <form id="contact-form" class="contact-form animate-on-scroll">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option value="Sewing">Sewing & Tailoring</option>
+              <option value="Mobile Fridge">Mobile Fridge Rental</option>
+              <option value="Tents & Chairs">Tents & Chairs</option>
+              <option value="Sprinter Hire">Sprinter Hire</option>
+              <option value="Multiple">Multiple Services</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Details</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell us dates, quantities, or special requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Inquiry</button>
+          <p id="form-status" class="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer animate-on-scroll">
+    <div class="container">
+      <p>&copy; <span id="current-year"></span> Nkhelebeni Tiger1. All rights reserved.</p>
+      <div class="contact-info">
+        <p>📞 Call/WhatsApp: 0721739364</p>
+        <p>📍 Location: Mukula/Limpopo</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/27721739364?text=Hi%20Nkhelebeni%20Tiger1!%20I'm%20interested%20in%20your%20services." 
+     class="whatsapp-btn" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" class="whatsapp-icon">
+      <path fill="currentColor" d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-4.713 1.262 1.262-4.669-0.292-0.508c-1.207-2.100-1.847-4.507-1.847-6.924 0-7.435 6.065-13.5 13.5-13.5s13.5 6.065 13.5 13.5-6.065 13.5-13.5 13.5zM21.793 18.293c-0.214-0.107-1.262-0.622-1.456-0.694-0.194-0.072-0.336-0.107-0.476 0.107-0.140 0.214-0.541 0.694-0.664 0.836-0.123 0.142-0.246 0.160-0.460 0.053-1.783-0.893-2.953-1.593-4.13-3.607-0.312-0.534 0.312-0.497 0.893-1.656 0.098-0.214 0.049-0.392-0.025-0.534-0.074-0.142-0.664-1.602-0.911-2.193-0.240-0.576-0.484-0.498-0.664-0.507-0.171-0.009-0.367-0.009-0.563-0.009s-0.514 0.071-0.782 0.363c-0.268 0.292-1.025 1.001-1.025 2.443s1.05 2.839 1.197 3.036c0.147 0.196 2.065 3.155 5.013 4.427 1.956 0.844 2.427 0.675 2.853 0.631 0.426-0.044 1.262-0.516 1.44-1.014 0.178-0.498 0.178-0.926 0.125-1.014-0.053-0.088-0.214-0.142-0.428-0.249z"/>
+    </svg>
+    <span class="whatsapp-text">Chat on WhatsApp</span>
+  </a>
+
+  <!-- Feedback Popup Modal -->
+  <div id="feedback-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h3>How was your experience?</h3>
+      <p class="modal-subtitle">Your feedback helps us serve you better.</p>
+      <form id="feedback-form">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="fb-name" required placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label>Rating</label>
+          <div class="star-rating" id="star-rating">
+            <span data-value="1">★</span>
+            <span data-value="2">★</span>
+            <span data-value="3">★</span>
+            <span data-value="4">★</span>
+            <span data-value="5">★</span>
+          </div>
+          <input type="hidden" id="fb-rating" value="0">
+        </div>
+        <div class="form-group">
+          <label>Service Used</label>
+          <select id="fb-service" required>
+            <option value="" disabled selected>Select service</option>
+            <option value="Sewing">Sewing & Tailoring</option>
+            <option value="Mobile Fridge">Mobile Fridge Rental</option>
+            <option value="Tents & Chairs">Tents & Chairs</option>
+            <option value="Sprinter Hire">Sprinter Hire</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Your Feedback</label>
+          <textarea id="fb-message" rows="3" required placeholder="Tell us what you liked or how we can improve..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit Feedback</button>
+        <button type="button" class="btn-skip">No thanks</button>
+        <p id="fb-status" class="form-status"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
